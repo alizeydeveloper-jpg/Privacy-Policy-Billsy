@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Privacy Policy — Billsy</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --brand: #6C63FF;
+    --brand-light: #EAE9FF;
+    --text-primary: #1A1A2E;
+    --text-secondary: #5A5870;
+    --text-muted: #9896B0;
+    --surface: #FFFFFF;
+    --bg: #F5F4FF;
+    --border: #E2E0FF;
+    --radius: 16px;
+  }
+
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+                 "Helvetica Neue", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text-primary);
+    line-height: 1.75;
+    font-size: 16px;
+  }
+
+  /* ── Header ── */
+  header {
+    background: var(--brand);
+    padding: 48px 24px 40px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  header::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse at 70% 0%, #8B85FF 0%, transparent 60%);
+    pointer-events: none;
+  }
+  .header-icon {
+    width: 60px;
+    height: 60px;
+    background: rgba(255,255,255,0.2);
+    border-radius: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 16px;
+    font-size: 28px;
+  }
+  header h1 {
+    font-size: 26px;
+    font-weight: 800;
+    color: #fff;
+    letter-spacing: -0.4px;
+  }
+  header p {
+    color: rgba(255,255,255,0.82);
+    font-size: 14px;
+    margin-top: 6px;
+  }
+
+  /* ── Wrapper ── */
+  .wrapper {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 40px 20px 80px;
+  }
+
+  /* ── Cards ── */
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 28px 28px 24px;
+    margin-bottom: 20px;
+  }
+
+  .card-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 16px;
+  }
+  .card-icon {
+    width: 38px;
+    height: 38px;
+    border-radius: 10px;
+    background: var(--brand-light);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    flex-shrink: 0;
+  }
+  .card h2 {
+    font-size: 17px;
+    font-weight: 700;
+    color: var(--text-primary);
+  }
+
+  p { color: var(--text-secondary); font-size: 15px; margin-bottom: 12px; }
+  p:last-child { margin-bottom: 0; }
+
+  ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  ul li {
+    color: var(--text-secondary);
+    font-size: 15px;
+    padding: 6px 0 6px 22px;
+    position: relative;
+    border-bottom: 1px solid var(--border);
+  }
+  ul li:last-child { border-bottom: none; }
+  ul li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: var(--brand);
+    font-weight: 700;
+  }
+
+  /* ── Highlight box ── */
+  .highlight {
+    background: var(--brand-light);
+    border-left: 4px solid var(--brand);
+    border-radius: 0 12px 12px 0;
+    padding: 16px 20px;
+    margin-bottom: 20px;
+  }
+  .highlight p {
+    color: #4A44B5;
+    font-size: 15px;
+    font-weight: 500;
+    margin: 0;
+  }
+
+  /* ── Contact ── */
+  .contact-card {
+    background: var(--brand);
+    border-radius: var(--radius);
+    padding: 28px;
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  .contact-card h2 { color: #fff; font-size: 18px; margin-bottom: 8px; }
+  .contact-card p { color: rgba(255,255,255,0.85); font-size: 14px; }
+  .contact-card a {
+    display: inline-block;
+    margin-top: 14px;
+    background: rgba(255,255,255,0.2);
+    color: #fff;
+    font-weight: 600;
+    text-decoration: none;
+    padding: 10px 24px;
+    border-radius: 50px;
+    font-size: 14px;
+    border: 1px solid rgba(255,255,255,0.35);
+  }
+
+  /* ── Meta ── */
+  .meta {
+    text-align: center;
+    font-size: 13px;
+    color: var(--text-muted);
+    margin-top: 8px;
+  }
+
+  @media (max-width: 480px) {
+    .card { padding: 20px 18px; }
+    header { padding: 36px 20px 32px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-icon">🧾</div>
+  <h1>Privacy Policy</h1>
+  <p>Billsy — Bill Splitter App &nbsp;·&nbsp; Effective: 10 June 2026</p>
+</header>
+
+<div class="wrapper">
+
+  <div class="highlight">
+    <p>📋 Billsy does not collect, store, or share any personal data. All calculations happen entirely on your device.</p>
+  </div>
+
+  <!-- 1 -->
+  <div class="card">
+    <div class="card-header">
+      <div class="card-icon">ℹ️</div>
+      <h2>About This Policy</h2>
+    </div>
+    <p>This Privacy Policy describes how Billsy ("the App"), developed by Alizey Developer, handles information when you use the app on your Android device.</p>
+    <p>By using Billsy, you agree to the practices described in this policy.</p>
+  </div>
+
+  <!-- 2 -->
+  <div class="card">
+    <div class="card-header">
+      <div class="card-icon">🔒</div>
+      <h2>Information We Do Not Collect</h2>
+    </div>
+    <p>Billsy is designed with your privacy as the top priority. We do <strong>not</strong> collect or have access to:</p>
+    <ul>
+      <li>Personal identification information (name, email, phone number)</li>
+      <li>Financial data or bill amounts you enter</li>
+      <li>Device identifiers or advertising IDs</li>
+      <li>Location data</li>
+      <li>Usage analytics or crash reports</li>
+      <li>Contacts, camera, microphone, or any device permissions</li>
+    </ul>
+  </div>
+
+  <!-- 3 -->
+  <div class="card">
+    <div class="card-header">
+      <div class="card-icon">📱</div>
+      <h2>How the App Works</h2>
+    </div>
+    <p>All bill calculations — including total amount, tip percentage, number of people, and per-person split — are performed locally on your device.</p>
+    <p>No data is transmitted to any server, third party, or cloud service. No internet connection is required to use any feature of Billsy.</p>
+  </div>
+
+  <!-- 4 -->
+  <div class="card">
+    <div class="card-header">
+      <div class="card-icon">💾</div>
+      <h2>Local Storage</h2>
+    </div>
+    <p>Billsy saves only your theme preference (Light or Dark mode) in your device's local app storage using Android SharedPreferences.</p>
+    <p>This preference never leaves your device and is only used to remember your display setting between sessions. You can clear it at any time by clearing the app's data from your device settings.</p>
+  </div>
+
+  <!-- 5 -->
+  <div class="card">
+    <div class="card-header">
+      <div class="card-icon">📋</div>
+      <h2>Clipboard Access</h2>
+    </div>
+    <p>When you tap "Copy Result," Billsy writes the calculated split summary to your device's clipboard. This action is performed only on your explicit request.</p>
+    <p>We do not read, monitor, or access clipboard content at any other time.</p>
+  </div>
+
+  <!-- 6 -->
+  <div class="card">
+    <div class="card-header">
+      <div class="card-icon">🚫</div>
+      <h2>No Ads, No Tracking</h2>
+    </div>
+    <p>Billsy contains:</p>
+    <ul>
+      <li>No advertisements of any kind</li>
+      <li>No third-party analytics SDKs (e.g. Firebase, Mixpanel, Facebook SDK)</li>
+      <li>No tracking pixels or behavioral profiling</li>
+      <li>No in-app purchases or subscription services</li>
+      <li>No third-party SDKs of any kind</li>
+    </ul>
+  </div>
+
+  <!-- 7 -->
+  <div class="card">
+    <div class="card-header">
+      <div class="card-icon">👶</div>
+      <h2>Children's Privacy</h2>
+    </div>
+    <p>Billsy does not knowingly collect any information from anyone, including children under the age of 13. Because no data is collected at all, Billsy is safe for users of all ages.</p>
+  </div>
+
+  <!-- 8 -->
+  <div class="card">
+    <div class="card-header">
+      <div class="card-icon">🔄</div>
+      <h2>Changes to This Policy</h2>
+    </div>
+    <p>If this Privacy Policy is updated, the revised version will be published at the same URL with an updated effective date. Continued use of the App after changes are posted constitutes your acceptance of the updated policy.</p>
+    <p>We will notify users of significant changes through the app's Play Store listing page.</p>
+  </div>
+
+  <!-- Contact -->
+  <div class="contact-card">
+    <h2>Questions?</h2>
+    <p>If you have any questions about this Privacy Policy or Billsy's data practices, feel free to reach out.</p>
+    <a href="mailto:alizeydeveloper@gmail.com">alizeydeveloper@gmail.com</a>
+  </div>
+
+  <p class="meta">Billsy &nbsp;·&nbsp; Version 1.0 &nbsp;·&nbsp; Last updated: 10 June 2026<br>Developer: Alizey Developer</p>
+
+</div>
+</body>
+</html>
